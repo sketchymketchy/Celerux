@@ -1,0 +1,3 @@
+this is my linux distro called celerux, it is open source and it has no trackers no ads or anything and is purely designed to just work on 1gb of ram. The software is a ram based operating system but can also be used
+normally with at least 8 gb of storage. Please contact me at Phaenic@protonmail.com to report any bugs, problems or to work out something. I additionally recommend you use it on AMD and INTEL devices, support for
+nvidia gpus are partially supported due to nvidia not releasing any drivers for this linux distro but AMD gpus are fully supported and can play games and do normal tasks as you would on other operating systems.
